@@ -9,4 +9,4 @@ resources:
 images:
 - name: mariahwy/hello-app
   newName: mariahwy/hello-app
-  newTag: 9addc5b
+  newTag: 6db31c0
